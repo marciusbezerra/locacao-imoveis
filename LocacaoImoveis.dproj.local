@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2010/12/09 14:35:23.205.pas,C:\Users\Marcius\Documents\RAD Studio\Projects\Unit3.pas=D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\Main.pas</Transaction>
+    <Transaction>2010/12/09 14:35:23.264.dfm,C:\Users\Marcius\Documents\RAD Studio\Projects\Unit3.dfm=D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\Main.dfm</Transaction>
+    <Transaction>2010/12/09 14:35:32.355.dproj,C:\Users\Marcius\Documents\RAD Studio\Projects\Project3.dproj=D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\LocacaoImoveis.dproj</Transaction>
+    <Transaction>2010/12/09 18:46:15.757.pas,D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\Unit1.pas=D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\RlBairros.pas</Transaction>
+    <Transaction>2010/12/09 18:46:15.757.dfm,D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\Unit1.dfm=D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\RlBairros.dfm</Transaction>
+    <Transaction>2010/12/09 19:03:11.383.pas,D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\Unit1.pas=D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\RlBuscas.pas</Transaction>
+    <Transaction>2010/12/09 19:03:11.383.dfm,D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\Unit1.dfm=D:\Servicos\Para o CD RW\Prog\Delphi\Locacao Imoveis\RlBuscas.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
